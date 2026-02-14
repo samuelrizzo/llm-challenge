@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun install:*)",
+      "Bash(bunx prisma generate:*)",
+      "Bash(bunx tsc:*)",
+      "Bash(python -c \"import random,string; dbname=''''.join\\(random.choices\\(string.ascii_lowercase+string.digits,k=6\\)\\); secret=''''.join\\(random.choices\\(string.ascii_lowercase+string.digits,k=32\\)\\); print\\(f''DB={dbname}''\\); print\\(f''SECRET={secret}''\\)\")",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(python -c:*)",
+      "Bash(docker compose up:*)",
+      "Bash(bunx prisma db push:*)",
+      "Bash(bun:*)",
+      "Bash(curl:*)",
+      "Bash(powershell:*)",
+      "Bash($env:Path = \"C:\\\\Users\\\\samue\\\\.bun\\\\bin;\" + $env:Path)",
+      "Bash(export PATH=\"/c/Users/samue/.bun/bin:$PATH\")",
+      "Bash(API_URL=http://localhost:3002 bun scripts/benchmark.ts:*)"
+    ]
+  }
+}

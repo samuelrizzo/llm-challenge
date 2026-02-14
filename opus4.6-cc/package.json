@@ -1,0 +1,26 @@
+{
+  "name": "bun-rest-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "db:generate": "bunx prisma generate",
+    "db:migrate": "bunx prisma migrate deploy",
+    "db:push": "bunx prisma db push"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "@prisma/client": "^6.3.1",
+    "bcryptjs": "^2.4.3",
+    "ioredis": "^5.9.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/bun": "^1.3.9",
+    "@types/jsonwebtoken": "^9.0.7",
+    "prisma": "^6.3.1",
+    "typescript": "^5.7.3"
+  }
+}
