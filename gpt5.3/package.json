@@ -1,0 +1,27 @@
+{
+  "name": "bun-prisma-rest-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "seed": "bun prisma/seed.ts",
+    "benchmark": "bun scripts/benchmark.ts",
+    "typecheck": "tsc --noEmit",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.4.1",
+    "ioredis": "^5.7.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "bun-types": "latest",
+    "prisma": "^6.4.1",
+    "typescript": "^5.7.3"
+  }
+}
